@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Varun Sharma | Software Engineer</title>
+  <meta name="description" content="Software Engineer portfolio — projects, skills, experience, contact." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#home" aria-label="Go to top">Varun</a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav__btn" id="navBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div class="container hero__grid">
+      <div class="hero__left">
+        <p class="pill">Open to Software Engineer Roles</p>
+        <h1>
+          Hi, I’m <span class="accent">Varun Sharma</span>.
+        </h1>
+        <p class="subtitle">
+          I build clean, reliable software — APIs, backend systems, and web apps. I enjoy solving real-world problems and writing readable code.
+        </p>
+
+        <div class="cta">
+          <a class="btn btn--primary" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="assets/VarunSharma.pdf" target="_blank" rel="noreferrer">
+            Download Resume
+          </a>
+        </div>
+
+        <div class="links">
+          <a href="https://github.com/your-username" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:youremail@example.com">youremail@example.com</a>
+        </div>
+      </div>
+
+      <aside class="hero__right card">
+        <div class="profile">
+          <img src="assets/profile.jpg" alt="Profile photo" onerror="this.style.display='none'" />
+          <div>
+            <h2 class="card__title">Quick Summary</h2>
+            <p class="muted">
+              Backend-focused engineer. Strong with APIs, databases, and practical system design basics.
+            </p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <p class="stat__label">Primary Stack</p>
+            <p class="stat__value">Go • SQL • Docker</p>
+          </div>
+          <div class="stat">
+            <p class="stat__label">Focus</p>
+            <p class="stat__value">Backend + APIs</p>
+          </div>
+          <div class="stat">
+            <p class="stat__label">Location</p>
+            <p class="stat__value">India</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Projects</h2>
+        <p class="muted">3–5 strong projects are enough if they’re well-documented and real-world.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>URL Shortener API</h3>
+          <p class="muted">Go • PostgreSQL • Redis • Docker</p>
+          <p>Shorten URLs, track analytics, and improve performance using caching.</p>
+          <ul class="bullets">
+            <li>Rate limiting + validation</li>
+            <li>Redis cache for hot reads</li>
+            <li>Docker compose local setup</li>
+          </ul>
+          <div class="card__actions">
+            <a class="btn btn--small" href="https://github.com/your-username/url-shortener" target="_blank" rel="noreferrer">Code</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Live</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Job Portal Backend</h3>
+          <p class="muted">Go/Node • REST • PostgreSQL</p>
+          <p>Backend for job listings, recruiter actions, and applications workflow.</p>
+          <ul class="bullets">
+            <li>Role-based access (admin/recruiter/user)</li>
+            <li>Search + filters + pagination</li>
+            <li>Clean folder structure</li>
+          </ul>
+          <div class="card__actions">
+            <a class="btn btn--small" href="https://github.com/your-username/job-portal-api" target="_blank" rel="noreferrer">Code</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Live</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Auth Service</h3>
+          <p class="muted">Go • JWT • Refresh Tokens</p>
+          <p>Authentication service with refresh rotation and secure password hashing.</p>
+          <ul class="bullets">
+            <li>JWT + refresh token rotation</li>
+            <li>Logout + token revocation</li>
+            <li>Structured logging</li>
+          </ul>
+          <div class="card__actions">
+            <a class="btn btn--small" href="https://github.com/your-username/auth-service" target="_blank" rel="noreferrer">Code</a>
+            <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noreferrer">Docs</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Skills</h2>
+        <p class="muted">Keep this honest. Interviews become easier.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Go</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Backend</h3>
+          <div class="tags">
+            <span class="tag">REST APIs</span>
+            <span class="tag">Auth (JWT)</span>
+            <span class="tag">Microservices</span>
+            <span class="tag">Caching</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tools</h3>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Linux</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Redis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Experience</h2>
+        <p class="muted">Add internship, freelance, or strong “project experience”.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="dot"></div>
+          <div class="timeline__content card">
+            <h3>Software Engineer Intern — Company Name</h3>
+            <p class="muted">Month YYYY – Month YYYY • Remote/City</p>
+            <ul class="bullets">
+              <li>Built REST APIs and integrated database queries</li>
+              <li>Optimized response time by X% using indexing/caching</li>
+              <li>Wrote unit tests and improved code quality</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="dot"></div>
+          <div class="timeline__content card">
+            <h3>Personal Projects</h3>
+            <p class="muted">Ongoing</p>
+            <ul class="bullets">
+              <li>Built 3+ production-like backend projects with docs</li>
+              <li>Practiced system design fundamentals and scaling basics</li>
+              <li>Used Docker and deployed apps on free hosting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Contact</h2>
+        <p class="muted">This form opens your email app (no backend needed).</p>
+      </div>
+
+      <div class="contact">
+        <div class="card">
+          <h3>Send a message</h3>
+          <form id="contactForm" class="form">
+            <label>
+              Name
+              <input name="name" type="text" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" placeholder="Hi Varun, I want to talk about..." required></textarea>
+            </label>
+
+            <button class="btn btn--primary" type="submit">Send</button>
+            <p class="muted tiny">Tip: replace my email in script.js with yours.</p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Direct Links</h3>
+          <div class="direct">
+            <a href="mailto:youremail@example.com">youremail@example.com</a>
+            <a href="https://github.com/your-username" target="_blank" rel="noreferrer">github.com/your-username</a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noreferrer">linkedin.com/in/your-username</a>
+          </div>
+
+          <div class="note">
+            <h4>Make your projects stand out</h4>
+            <p class="muted">
+              Add a strong README: problem → features → tech → how to run → API endpoints → screenshots.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Varun Sharma</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
